@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>EngageX — Instagram Engagement Growth Agency</title>
+
+<meta name="description" content="Premium Instagram engagement growth agency helping creators, influencers and brands increase reach, engagement and social proof." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+:root{
+    --bg:#050505;
+    --card:rgba(255,255,255,0.06);
+    --border:rgba(255,255,255,0.08);
+    --text:#ffffff;
+    --muted:#b7b7b7;
+    --gradient:linear-gradient(135deg,#7b61ff,#00c2ff);
+    --shadow:0 20px 50px rgba(0,0,0,0.45);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top left, rgba(123,97,255,0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(0,194,255,0.14), transparent 30%),
+    radial-gradient(circle at bottom center, rgba(123,97,255,0.12), transparent 35%);
+    z-index:-1;
+}
+
+.container{
+    width:min(1180px,90%);
+    margin:auto;
+}
+
+section{
+    padding:100px 0;
+    position:relative;
+}
+
+h1,h2,h3{
+    line-height:1.1;
+}
+
+p{
+    color:var(--muted);
+    line-height:1.7;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+}
+
+.btn-group{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+    margin-top:35px;
+}
+
+.btn{
+    padding:16px 30px;
+    border-radius:14px;
+    font-weight:600;
+    transition:0.4s;
+    border:1px solid transparent;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+}
+
+.btn-primary{
+    background:var(--gradient);
+    color:#fff;
+    box-shadow:0 10px 30px rgba(123,97,255,0.35);
+}
+
+.btn-primary:hover{
+    transform:translateY(-4px);
+}
+
+.btn-secondary{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(14px);
+}
+
+.btn-secondary:hover{
+    background:rgba(255,255,255,0.09);
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title span{
+    background:var(--gradient);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    font-weight:700;
+    display:inline-block;
+    margin-bottom:16px;
+}
+
+.section-title h2{
+    font-size:clamp(2rem,4vw,3.4rem);
+    margin-bottom:18px;
+}
+
+.glass{
+    background:var(--card);
+    border:1px solid var(--border);
+    backdrop-filter:blur(18px);
+    box-shadow:var(--shadow);
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+    background:rgba(0,0,0,0.45);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+nav{
+    height:78px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:-1px;
+}
+
+.logo span{
+    background:var(--gradient);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+}
+
+.nav-links a{
+    color:#ddd;
+    transition:0.3s;
+    font-size:0.95rem;
+}
+
+.nav-links a:hover{
+    color:#fff;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:60px;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:clamp(3rem,6vw,5.7rem);
+    font-weight:800;
+    letter-spacing:-3px;
+    margin-bottom:24px;
+}
+
+.hero h1 span{
+    background:var(--gradient);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    font-size:1.1rem;
+    max-width:650px;
+}
+
+.hero-card{
+    padding:30px;
+    border-radius:28px;
+    position:relative;
+}
+
+.hero-card::before{
+    content:'';
+    position:absolute;
+    inset:-2px;
+    border-radius:30px;
+    background:var(--gradient);
+    z-index:-1;
+    opacity:0.3;
+    filter:blur(20px);
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:50px;
+}
+
+.stat-box{
+    padding:24px;
+    border-radius:22px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.stat-box:hover{
+    transform:translateY(-8px);
+}
+
+.stat-box h3{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.floating{
+    animation:float 5s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-18px);
+    }
+}
+
+.dashboard{
+    display:grid;
+    gap:20px;
+}
+
+.analytics-card{
+    border-radius:24px;
+    padding:28px;
+}
+
+.chart{
+    height:220px;
+    margin-top:20px;
+    position:relative;
+    overflow:hidden;
+}
+
+.chart::before{
+    content:'';
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:
+    linear-gradient(transparent 95%, rgba(255,255,255,0.05) 95%),
+    linear-gradient(90deg, transparent 95%, rgba(255,255,255,0.05) 95%);
+    background-size:50px 50px;
+}
+
+.line{
+    position:absolute;
+    bottom:40px;
+    left:20px;
+    width:85%;
+    height:120px;
+    border-radius:200px;
+    border:4px solid transparent;
+    border-top-color:#00c2ff;
+    border-right-color:#7b61ff;
+    transform:rotate(-8deg);
+}
+
+.about-grid,
+.results-grid,
+.testimonial-grid,
+.features-grid,
+.pricing-grid,
+.footer-grid{
+    display:grid;
+    gap:28px;
+}
+
+.about-grid{
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+}
+
+.about-card{
+    padding:40px;
+    border-radius:30px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+}
+
+.service-card{
+    padding:35px;
+    border-radius:26px;
+    transition:0.45s;
+    position:relative;
+    overflow:hidden;
+}
+
+.service-card::before{
+    content:'';
+    position:absolute;
+    width:140px;
+    height:140px;
+    background:rgba(123,97,255,0.15);
+    border-radius:50%;
+    top:-40px;
+    right:-40px;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(123,97,255,0.4);
+}
+
+.service-icon{
+    width:70px;
+    height:70px;
+    border-radius:20px;
+    background:var(--gradient);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.5rem;
+    margin-bottom:24px;
+}
+
+.results-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.result-card{
+    padding:30px;
+    border-radius:28px;
+}
+
+.result-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.progress{
+    height:12px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.06);
+    overflow:hidden;
+    margin-top:15px;
+}
+
+.progress span{
+    display:block;
+    height:100%;
+    background:var(--gradient);
+}
+
+.testimonial-grid{
+    grid-template-columns:repeat(3,1fr);
+}
+
+.testimonial{
+    padding:30px;
+    border-radius:24px;
+}
+
+.user{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:18px;
+}
+
+.avatar{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:var(--gradient);
+}
+
+.stars{
+    color:#ffd54a;
+    margin-bottom:15px;
+}
+
+.features-grid{
+    grid-template-columns:repeat(5,1fr);
+}
+
+.feature{
+    padding:30px 20px;
+    border-radius:24px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.feature:hover{
+    transform:translateY(-8px);
+}
+
+.feature i{
+    font-size:2rem;
+    margin-bottom:18px;
+    background:var(--gradient);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.pricing-grid{
+    grid-template-columns:repeat(3,1fr);
+}
+
+.price-card{
+    padding:40px;
+    border-radius:28px;
+    transition:0.4s;
+    position:relative;
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+}
+
+.price-card.featured{
+    border:1px solid rgba(123,97,255,0.4);
+}
+
+.price{
+    font-size:3rem;
+    font-weight:800;
+    margin:20px 0;
+}
+
+.price-card ul{
+    list-style:none;
+    margin:30px 0;
+}
+
+.price-card ul li{
+    margin-bottom:16px;
+    color:#d3d3d3;
+}
+
+.price-card ul li i{
+    color:#00c2ff;
+    margin-right:10px;
+}
+
+.faq-container{
+    max-width:850px;
+    margin:auto;
+}
+
+.faq-item{
+    border-radius:20px;
+    margin-bottom:18px;
+    overflow:hidden;
+}
+
+.faq-question{
+    padding:24px;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.faq-answer{
+    padding:0 24px 24px;
+    display:none;
+}
+
+.cta-box{
+    padding:70px;
+    border-radius:34px;
+    text-align:center;
+    overflow:hidden;
+    position:relative;
+}
+
+.cta-box::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:rgba(123,97,255,0.18);
+    border-radius:50%;
+    top:-250px;
+    left:50%;
+    transform:translateX(-50%);
+    filter:blur(60px);
+}
+
+footer{
+    padding:40px 0;
+    border-top:1px solid rgba(255,255,255,0.05);
+}
+
+.footer-grid{
+    grid-template-columns:repeat(3,1fr);
+    align-items:center;
+}
+
+.socials{
+    display:flex;
+    gap:16px;
+}
+
+.socials a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,0.06);
+    transition:0.3s;
+}
+
+.socials a:hover{
+    background:linear-gradient(135deg,#7b61ff,#00c2ff);
+    transform:translateY(-5px);
+}
+
+.glow{
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:rgba(123,97,255,0.18);
+    filter:blur(100px);
+    border-radius:50%;
+    top:-200px;
+    right:-100px;
+    z-index:-1;
+}
+
+@media(max-width:1100px){
+
+    .hero-grid,
+    .about-grid,
+    .services-grid,
+    .results-grid,
+    .testimonial-grid,
+    .pricing-grid,
+    .features-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        padding-top:120px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .cta-box{
+        padding:50px 25px;
+    }
+}
+
+@media(max-width:700px){
+
+    section{
+        padding:80px 0;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .btn{
+        width:100%;
+        justify-content:center;
+    }
+
+    .service-card,
+    .price-card,
+    .testimonial,
+    .about-card{
+        padding:28px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">Engage<span>X</span></div>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#results">Results</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="glow"></div>
+
+    <div class="container hero-grid">
+
+        <div>
+
+            <h1>
+                Boost Your Instagram
+                <span>Engagement</span>
+                & Social Proof
+            </h1>
+
+            <p>
+                Premium Instagram engagement growth services designed for creators, coaches,
+                influencers and brands who want higher reach, stronger authority and faster profile growth.
+            </p>
+
+            <div class="btn-group">
+                <a href="#results" class="btn btn-primary">
+                    <i class="fa-solid fa-chart-line"></i>
+                    View Results
+                </a>
+
+                <a href="#pricing" class="btn btn-secondary">
+                    <i class="fa-solid fa-rocket"></i>
+                    Start Growth
+                </a>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-box glass">
+                    <h3>10M+</h3>
+                    <p>Reach Boosted</p>
+                </div>
+
+                <div class="stat-box glass">
+                    <h3>500+</h3>
+                    <p>Happy Clients</p>
+                </div>
+
+                <div class="stat-box glass">
+                    <h3>24/7</h3>
+                    <p>Support Team</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="dashboard floating">
+
+            <div class="analytics-card glass hero-card">
+
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <div>
+                        <h3>Instagram Analytics</h3>
+                        <p>Performance Growth Dashboard</p>
+                    </div>
+
+                    <i class="fa-brands fa-instagram" style="font-size:2rem;"></i>
+                </div>
+
+                <div class="chart">
+                    <div class="line"></div>
+                </div>
+
+            </div>
+
+            <div class="analytics-card glass">
+
+                <div style="display:flex;justify-content:space-between;">
+                    <div>
+                        <h2>+482%</h2>
+                        <p>Engagement Increase</p>
+                    </div>
+
+                    <div>
+                        <h2>+1.2M</h2>
+                        <p>Organic Reach</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+
+        <div class="section-title">
+            <span>ABOUT US</span>
+            <h2>Helping Creators Grow Faster</h2>
+            <p>
+                We help Instagram creators, personal brands and businesses increase engagement,
+                profile activity and audience trust with premium growth strategies.
+            </p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card glass">
+                <h3 style="font-size:2rem;margin-bottom:20px;">
+                    Premium Instagram Growth Solutions
+                </h3>
+
+                <p>
+                    Our agency focuses on engagement growth that improves visibility,
+                    strengthens social proof and helps your content perform better across Reels,
+                    Stories and Explore reach.
+                </p>
+            </div>
+
+            <div class="about-card glass">
+                <div style="display:grid;gap:20px;">
+
+                    <div>
+                        <h3 style="margin-bottom:10px;">Real Audience Visibility</h3>
+                        <p>Boost reach and engagement performance with strategic delivery systems.</p>
+                    </div>
+
+                    <div>
+                        <h3 style="margin-bottom:10px;">Creator-Focused Growth</h3>
+                        <p>Built specifically for influencers, fitness coaches and modern brands.</p>
+                    </div>
+
+                    <div>
+                        <h3 style="margin-bottom:10px;">Fast Support</h3>
+                        <p>Dedicated support team helping you scale consistently.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="services">
+    <div class="container">
+
+        <div class="section-title">
+            <span>SERVICES</span>
+            <h2>Premium Growth Services</h2>
+            <p>
+                High-converting Instagram engagement services designed for rapid profile authority.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card glass">
+                <div class="service-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <h3>Likes Growth</h3>
+                <p>Increase post credibility and social proof with premium engagement boosts.</p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="service-icon">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+                <h3>Reels Reach Push</h3>
+                <p>Boost reel visibility and improve algorithm reach for stronger exposure.</p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="service-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h3>Followers Growth</h3>
+                <p>Grow your audience authority with optimized engagement strategies.</p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="service-icon">
+                    <i class="fa-solid fa-comment"></i>
+                </div>
+                <h3>Comments Boost</h3>
+                <p>Increase profile interaction and improve content engagement signals.</p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="service-icon">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+                <h3>Story Views</h3>
+                <p>Strengthen account activity with higher story engagement and retention.</p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="service-icon">
+                    <i class="fa-solid fa-chart-simple"></i>
+                </div>
+                <h3>Creator Packages</h3>
+                <p>All-in-one premium growth systems tailored for creators and influencers.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="results">
+    <div class="container">
+
+        <div class="section-title">
+            <span>RESULTS</span>
+            <h2>Real Performance Growth</h2>
+            <p>
+                Modern analytics-driven engagement growth with measurable improvements.
+            </p>
+        </div>
+
+        <div class="results-grid">
+
+            <div class="result-card glass">
+
+                <div class="result-top">
+                    <div>
+                        <h3>Fitness Creator</h3>
+                        <p>30-Day Growth</p>
+                    </div>
+
+                    <h2>+320%</h2>
+                </div>
+
+                <p>Engagement Growth</p>
+
+                <div class="progress">
+                    <span style="width:92%;"></span>
+                </div>
+
+            </div>
+
+            <div class="result-card glass">
+
+                <div class="result-top">
+                    <div>
+                        <h3>Personal Brand</h3>
+                        <p>Reels Performance</p>
+                    </div>
+
+                    <h2>+1.8M</h2>
+                </div>
+
+                <p>Reach Increase</p>
+
+                <div class="progress">
+                    <span style="width:88%;"></span>
+                </div>
+
+            </div>
+
+            <div class="result-card glass">
+
+                <div class="result-top">
+                    <div>
+                        <h3>Business Profile</h3>
+                        <p>Profile Activity</p>
+                    </div>
+
+                    <h2>+460%</h2>
+                </div>
+
+                <p>Profile Visits</p>
+
+                <div class="progress">
+                    <span style="width:95%;"></span>
+                </div>
+
+            </div>
+
+            <div class="result-card glass">
+
+                <div class="result-top">
+                    <div>
+                        <h3>Influencer Account</h3>
+                        <p>Audience Growth</p>
+                    </div>
+
+                    <h2>+210K</h2>
+                </div>
+
+                <p>Follower Increase</p>
+
+                <div class="progress">
+                    <span style="width:82%;"></span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <div class="section-title">
+            <span>TESTIMONIALS</span>
+            <h2>Creators Love Working With Us</h2>
+            <p>
+                Trusted by influencers, coaches and fast-growing Instagram brands.
+            </p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial glass">
+
+                <div class="user">
+                    <div class="avatar"></div>
+
+                    <div>
+                        <h4>Sarah M.</h4>
+                        <p>Fitness Coach</p>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “My reels started reaching thousands more people within weeks.
+                    The engagement boost completely changed my account growth.”
+                </p>
+
+            </div>
+
+            <div class="testimonial glass">
+
+                <div class="user">
+                    <div class="avatar"></div>
+
+                    <div>
+                        <h4>Daniel R.</h4>
+                        <p>Personal Brand</p>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “Professional support, smooth delivery and premium results.
+                    My profile activity increased massively.”
+                </p>
+
+            </div>
+
+            <div class="testimonial glass">
+
+                <div class="user">
+                    <div class="avatar"></div>
+
+                    <div>
+                        <h4>Emily J.</h4>
+                        <p>Creator</p>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “This agency helped my content gain traction fast.
+                    The engagement quality feels premium and authentic.”
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <div class="section-title">
+            <span>WHY CHOOSE US</span>
+            <h2>Built For Sustainable Growth</h2>
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature glass">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3>Gradual Delivery</h3>
+            </div>
+
+            <div class="feature glass">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Safe Strategy</h3>
+            </div>
+
+            <div class="feature glass">
+                <i class="fa-solid fa-headset"></i>
+                <h3>Fast Support</h3>
+            </div>
+
+            <div class="feature glass">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Real Engagement Push</h3>
+            </div>
+
+            <div class="feature glass">
+                <i class="fa-solid fa-crown"></i>
+                <h3>Trusted By Creators</h3>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="pricing">
+    <div class="container">
+
+        <div class="section-title">
+            <span>PRICING</span>
+            <h2>Choose Your Growth Plan</h2>
+            <p>
+                Flexible pricing designed for creators and businesses at every stage.
+            </p>
+        </div>
+
+        <div class="pricing-grid">
+
+            <div class="price-card glass">
+
+                <h3>Starter</h3>
+
+                <div class="price">$49</div>
+
+                <p>Perfect for creators getting started.</p>
+
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Likes Growth</li>
+                    <li><i class="fa-solid fa-check"></i> Story Views</li>
+                    <li><i class="fa-solid fa-check"></i> Basic Support</li>
+                </ul>
+
+                <a href="#" class="btn btn-secondary" style="width:100%;justify-content:center;">
+                    Get Started
+                </a>
+
+            </div>
+
+            <div class="price-card glass featured">
+
+                <h3>Growth</h3>
+
+                <div class="price">$129</div>
+
+                <p>Best for fast engagement growth.</p>
+
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Reels Reach Push</li>
+                    <li><i class="fa-solid fa-check"></i> Followers Growth</li>
+                    <li><i class="fa-solid fa-check"></i> Priority Support</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;">
+                    Most Popular
+                </a>
+
+            </div>
+
+            <div class="price-card glass">
+
+                <h3>Pro</h3>
+
+                <div class="price">$299</div>
+
+                <p>Advanced creator scaling package.</p>
+
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Full Creator Package</li>
+                    <li><i class="fa-solid fa-check"></i> Engagement Boost</li>
+                    <li><i class="fa-solid fa-check"></i> Dedicated Manager</li>
+                </ul>
+
+                <a href="#" class="btn btn-secondary" style="width:100%;justify-content:center;">
+                    Scale Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="faq">
+    <div class="container">
+
+        <div class="section-title">
+            <span>FAQ</span>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item glass">
+                <div class="faq-question">
+                    <span>How fast do results start appearing?</span>
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    <p>Most clients start noticing engagement improvements within the first few days.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass">
+                <div class="faq-question">
+                    <span>Is the growth strategy safe?</span>
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    <p>Yes, we focus on gradual delivery and profile-friendly engagement strategies.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass">
+                <div class="faq-question">
+                    <span>Who are your services for?</span>
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    <p>Creators, influencers, fitness coaches, brands and small businesses.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <div class="cta-box glass">
+
+            <h2 style="font-size:clamp(2rem,4vw,4rem);margin-bottom:20px;">
+                Ready To Grow Your Instagram Presence?
+            </h2>
+
+            <p style="max-width:700px;margin:auto;">
+                Start building stronger engagement, higher reach and better social proof today.
+            </p>
+
+            <div class="btn-group" style="justify-content:center;">
+
+                <a href="#" class="btn btn-primary">
+                    <i class="fa-brands fa-instagram"></i>
+                    Instagram DM
+                </a>
+
+                <a href="#" class="btn btn-secondary">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    WhatsApp Contact
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+
+    <div class="container footer-grid">
+
+        <div>
+            <div class="logo">Engage<span>X</span></div>
+        </div>
+
+        <div style="text-align:center;">
+            <p>© 2026 EngageX. All Rights Reserved.</p>
+        </div>
+
+        <div class="socials" style="justify-content:flex-end;">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+    const question = item.querySelector('.faq-question');
+
+    question.addEventListener('click', () => {
+
+        const answer = item.querySelector('.faq-answer');
+        const icon = item.querySelector('i');
+
+        if(answer.style.display === 'block'){
+            answer.style.display = 'none';
+            icon.classList.remove('fa-minus');
+            icon.classList.add('fa-plus');
+        } else {
+            answer.style.display = 'block';
+            icon.classList.remove('fa-plus');
+            icon.classList.add('fa-minus');
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

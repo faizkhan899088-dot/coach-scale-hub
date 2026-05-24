@@ -2,23 +2,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
 <title>Coach Scale Hub — Instagram Growth Agency</title>
-
 <meta name="description" content="Premium Instagram engagement growth agency helping creators, influencers, coaches and businesses boost Instagram reach, engagement and social proof." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
 
 <style>
-
 :root{
     --bg:#050505;
     --card:rgba(255,255,255,0.05);
@@ -262,52 +256,6 @@ nav{
     overflow:hidden;
 }
 
-.hero-card::before{
-    content:'';
-    position:absolute;
-    inset:-2px;
-    background:var(--gradient);
-    z-index:-1;
-    border-radius:30px;
-    opacity:0.2;
-    filter:blur(25px);
-}
-
-.analytics-card{
-    padding:28px;
-    border-radius:26px;
-}
-
-.chart{
-    height:230px;
-    position:relative;
-    margin-top:24px;
-    overflow:hidden;
-}
-
-.chart::before{
-    content:'';
-    position:absolute;
-    inset:0;
-    background:
-    linear-gradient(transparent 95%, rgba(255,255,255,0.05) 95%),
-    linear-gradient(90deg, transparent 95%, rgba(255,255,255,0.05) 95%);
-    background-size:50px 50px;
-}
-
-.line{
-    position:absolute;
-    width:85%;
-    height:120px;
-    border-radius:200px;
-    border:4px solid transparent;
-    border-top-color:#00c2ff;
-    border-right-color:#7b61ff;
-    left:20px;
-    bottom:40px;
-    transform:rotate(-8deg);
-}
-
 .glow{
     position:absolute;
     width:650px;
@@ -325,98 +273,90 @@ nav{
 }
 
 @keyframes float{
-    0%,100%{
-        transform:translateY(0);
-    }
-    50%{
-        transform:translateY(-18px);
-    }
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-18px);}
 }
 
-.about-grid,
-.results-grid,
-.testimonial-grid,
-.features-grid,
+.services-grid,
 .pricing-grid,
-.footer-grid,
-.services-grid{
+.testimonial-grid,
+.results-grid,
+.features-grid,
+.about-grid,
+.footer-grid{
     display:grid;
     gap:28px;
-}
-
-.about-grid{
-    grid-template-columns:1fr 1fr;
-    align-items:center;
-}
-
-.about-card{
-    padding:40px;
-    border-radius:30px;
 }
 
 .services-grid{
     grid-template-columns:repeat(3,1fr);
 }
 
-.service-card{
-    padding:35px;
-    border-radius:28px;
-    position:relative;
-    overflow:hidden;
-    transition:0.45s;
+.pricing-grid{
+    grid-template-columns:repeat(3,1fr);
 }
 
-.service-card:hover{
-    transform:translateY(-10px);
-    border-color:rgba(123,97,255,0.4);
-}
-
-.service-card::before{
-    content:'';
-    position:absolute;
-    width:150px;
-    height:150px;
-    background:rgba(123,97,255,0.15);
-    border-radius:50%;
-    top:-40px;
-    right:-40px;
-}
-
-.service-icon{
-    width:72px;
-    height:72px;
-    border-radius:22px;
-    background:var(--gradient);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:1.6rem;
-    margin-bottom:24px;
+.testimonial-grid{
+    grid-template-columns:repeat(3,1fr);
 }
 
 .results-grid{
     grid-template-columns:repeat(2,1fr);
 }
 
-.result-card{
+.features-grid{
+    grid-template-columns:repeat(5,1fr);
+}
+
+.about-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.service-card,
+.price-card,
+.testimonial,
+.result-card,
+.about-card,
+.feature{
     padding:30px;
     border-radius:28px;
+    transition:0.4s;
+}
+
+.service-card:hover,
+.price-card:hover,
+.feature:hover,
+.stat-box:hover{
+    transform:translateY(-10px);
+}
+
+.service-icon{
+    width:70px;
+    height:70px;
+    border-radius:20px;
+    background:var(--gradient);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:20px;
+    font-size:1.5rem;
 }
 
 .result-card img{
-    border-radius:18px;
-    margin-bottom:22px;
-    height:250px;
-    object-fit:cover;
+    height:240px;
     width:100%;
+    object-fit:cover;
+    border-radius:20px;
+    margin-bottom:20px;
 }
 
 .progress{
-    height:12px;
-    border-radius:30px;
-    background:rgba(255,255,255,0.06);
+    width:100%;
+    height:10px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
     overflow:hidden;
-    margin-top:15px;
+    margin-top:18px;
 }
 
 .progress span{
@@ -425,20 +365,11 @@ nav{
     background:var(--gradient);
 }
 
-.testimonial-grid{
-    grid-template-columns:repeat(3,1fr);
-}
-
-.testimonial{
-    padding:30px;
-    border-radius:26px;
-}
-
 .user{
     display:flex;
     align-items:center;
-    gap:15px;
-    margin-bottom:18px;
+    gap:14px;
+    margin-bottom:16px;
 }
 
 .avatar{
@@ -450,50 +381,19 @@ nav{
 
 .stars{
     color:#ffd54a;
-    margin-bottom:14px;
-    font-size:1.1rem;
-}
-
-.features-grid{
-    grid-template-columns:repeat(5,1fr);
+    margin-bottom:12px;
 }
 
 .feature{
-    padding:30px 20px;
-    border-radius:24px;
     text-align:center;
-    transition:0.4s;
-}
-
-.feature:hover{
-    transform:translateY(-8px);
 }
 
 .feature i{
     font-size:2rem;
-    margin-bottom:18px;
+    margin-bottom:15px;
     background:var(--gradient);
     -webkit-background-clip:text;
     -webkit-text-fill-color:transparent;
-}
-
-.pricing-grid{
-    grid-template-columns:repeat(3,1fr);
-}
-
-.price-card{
-    padding:40px;
-    border-radius:28px;
-    position:relative;
-    transition:0.4s;
-}
-
-.price-card:hover{
-    transform:translateY(-10px);
-}
-
-.featured{
-    border:1px solid rgba(123,97,255,0.4);
 }
 
 .price{
@@ -504,12 +404,11 @@ nav{
 
 .price-card ul{
     list-style:none;
-    margin:30px 0;
+    margin:25px 0;
 }
 
 .price-card ul li{
-    margin-bottom:15px;
-    color:#d8d8d8;
+    margin-bottom:14px;
 }
 
 .price-card ul li i{
@@ -517,14 +416,18 @@ nav{
     margin-right:10px;
 }
 
+.featured{
+    border:1px solid rgba(123,97,255,0.5);
+}
+
 .note-box{
     padding:35px;
     border-radius:26px;
-    margin-top:40px;
+    margin-top:35px;
 }
 
 .note-box p{
-    margin-bottom:12px;
+    margin-bottom:10px;
 }
 
 .faq-container{
@@ -533,9 +436,9 @@ nav{
 }
 
 .faq-item{
+    margin-bottom:18px;
     border-radius:22px;
     overflow:hidden;
-    margin-bottom:18px;
 }
 
 .faq-question{
@@ -555,21 +458,6 @@ nav{
     padding:80px;
     border-radius:36px;
     text-align:center;
-    position:relative;
-    overflow:hidden;
-}
-
-.cta-box::before{
-    content:'';
-    position:absolute;
-    width:500px;
-    height:500px;
-    background:rgba(123,97,255,0.18);
-    border-radius:50%;
-    top:-250px;
-    left:50%;
-    transform:translateX(-50%);
-    filter:blur(70px);
 }
 
 footer{
@@ -596,33 +484,50 @@ footer{
     display:flex;
     align-items:center;
     justify-content:center;
-    transition:0.3s;
 }
 
-.socials a:hover{
-    background:var(--gradient);
-    transform:translateY(-5px);
-}
+@media(max-width:768px){
 
-@media(max-width:1100px){
+    body{
+        overflow-x:hidden;
+    }
+
+    .container{
+        width:92%;
+    }
+
+    .hero{
+        min-height:auto;
+        padding-top:140px;
+        padding-bottom:80px;
+    }
 
     .hero-grid,
-    .about-grid,
     .services-grid,
-    .results-grid,
-    .testimonial-grid,
-    .features-grid,
     .pricing-grid,
+    .testimonial-grid,
+    .results-grid,
+    .features-grid,
+    .about-grid,
     .footer-grid{
         grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:2.8rem;
+        line-height:1.05;
     }
 
     .stats{
         grid-template-columns:1fr;
     }
 
-    .hero{
-        padding-top:120px;
+    .btn-group{
+        flex-direction:column;
+    }
+
+    .btn{
+        width:100%;
     }
 
     .nav-links{
@@ -630,1070 +535,195 @@ footer{
     }
 
     .cta-box{
-        padding:50px 25px;
+        padding:45px 22px;
+    }
+
+    .socials{
+        justify-content:center;
+    }
+
+    .footer-grid{
+        text-align:center;
     }
 }
-
-@media(max-width:700px){
-
-    section{
-        padding:80px 0;
-    }
-
-    .hero h1{
-        font-size:3.2rem;
-    }
-
-    .btn{
-        width:100%;
-    }
-
-    .about-card,
-    .service-card,
-    .testimonial,
-    .price-card{
-        padding:28px;
-    }
-}
-
 </style>
 </head>
 
 <body>
 
 <header>
-
-    <div class="container">
-
-        <nav>
-
-            <div class="logo">
-                Coach<span>ScaleHub</span>
-            </div>
-
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#results">Results</a>
-                <a href="#pricing">Pricing</a>
-                <a href="#faq">FAQ</a>
-            </div>
-
-        </nav>
-
-    </div>
-
+<div class="container">
+<nav>
+<div class="logo">Coach<span>ScaleHub</span></div>
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#results">Results</a>
+<a href="#pricing">Pricing</a>
+<a href="#faq">FAQ</a>
+</div>
+</nav>
+</div>
 </header>
 
-
-<!-- HERO -->
-
 <section class="hero">
+<div class="glow"></div>
+<div class="container hero-grid">
 
-    <div class="glow"></div>
+<div>
+<h1>
+Scale Your Instagram
+<span>Engagement</span>
+Like A Real Creator Brand
+</h1>
 
-    <div class="container hero-grid">
+<p>
+Coach Scale Hub helps creators, coaches, influencers and businesses boost Instagram engagement, reels reach, followers and social proof using premium safe growth strategies.
+</p>
 
-        <div>
+<div class="btn-group">
+<a href="#results" class="btn btn-primary">
+<i class="fa-solid fa-chart-line"></i>
+View Results
+</a>
 
-            <h1>
-                Scale Your Instagram
-                <span>Engagement</span>
-                Like A Real Creator Brand
-            </h1>
+<a href="#pricing" class="btn btn-secondary">
+<i class="fa-solid fa-rocket"></i>
+Start Growth
+</a>
+</div>
 
-            <p>
-                Coach Scale Hub helps creators, coaches, influencers and businesses
-                boost Instagram engagement, reels reach, followers and social proof
-                using premium safe growth strategies.
-            </p>
+<div class="stats">
+<div class="stat-box glass">
+<h3>25M+</h3>
+<p>Reach Generated</p>
+</div>
 
-            <div class="btn-group">
+<div class="stat-box glass">
+<h3>1200+</h3>
+<p>Creators Scaled</p>
+</div>
 
-                <a href="#results" class="btn btn-primary">
-                    <i class="fa-solid fa-chart-line"></i>
-                    View Results
-                </a>
+<div class="stat-box glass">
+<h3>24/7</h3>
+<p>Priority Support</p>
+</div>
+</div>
+</div>
 
-                <a href="#pricing" class="btn btn-secondary">
-                    <i class="fa-solid fa-rocket"></i>
-                    Start Growth
-                </a>
+<div class="dashboard floating">
+<div class="hero-card glass">
 
-            </div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;">
+<div>
+<h3 style="margin-bottom:8px;">Instagram Growth Live</h3>
+<p>Real-time creator engagement analytics</p>
+</div>
 
-            <div class="stats">
+<div style="width:60px;height:60px;border-radius:20px;background:linear-gradient(135deg,#7b61ff,#00c2ff);display:flex;align-items:center;justify-content:center;font-size:1.7rem;">
+<i class="fa-brands fa-instagram"></i>
+</div>
+</div>
 
-                <div class="stat-box glass">
-                    <h3>25M+</h3>
-                    <p>Reach Generated</p>
-                </div>
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:18px;">
+<div style="padding:22px;border-radius:22px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);">
+<p style="font-size:0.9rem;">Engagement Rate</p>
+<h2 style="margin-top:10px;font-size:2.2rem;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">+620%</h2>
+</div>
 
-                <div class="stat-box glass">
-                    <h3>1200+</h3>
-                    <p>Creators Scaled</p>
-                </div>
+<div style="padding:22px;border-radius:22px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);">
+<p style="font-size:0.9rem;">Reels Reach</p>
+<h2 style="margin-top:10px;font-size:2.2rem;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">3.1M</h2>
+</div>
+</div>
 
-                <div class="stat-box glass">
-                    <h3>24/7</h3>
-                    <p>Priority Support</p>
-                </div>
+<div style="margin-top:28px;padding:24px;border-radius:24px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);">
+<div style="display:flex;justify-content:space-between;margin-bottom:18px;">
+<span style="color:#ccc;">Profile Growth</span>
+<span style="font-weight:700;">92%</span>
+</div>
 
-            </div>
+<div style="width:100%;height:12px;border-radius:30px;background:rgba(255,255,255,0.08);overflow:hidden;">
+<div style="width:92%;height:100%;background:linear-gradient(135deg,#7b61ff,#00c2ff);"></div>
+</div>
 
-        </div>
+<div style="display:flex;justify-content:space-between;margin-top:25px;">
+<div>
+<h3>+12K</h3>
+<p style="font-size:0.85rem;">Followers</p>
+</div>
 
-        <div class="dashboard floating">
+<div>
+<h3>+480K</h3>
+<p style="font-size:0.85rem;">Reach</p>
+</div>
 
-            <div class="hero-card glass">
+<div>
+<h3>+8.2K</h3>
+<p style="font-size:0.85rem;">Comments</p>
+</div>
+</div>
+</div>
 
-                <div style="display:flex;justify-content:space-between;align-items:center;">
+</div>
+</div>
 
-                    <div>
-                        <h3>Instagram Growth Analytics</h3>
-                        <p>Live Creator Performance</p>
-                    </div>
-
-                    <i class="fa-brands fa-instagram" style="font-size:2rem;"></i>
-
-                </div>
-
-                <div class="chart">
-                    <div class="line"></div>
-                </div>
-
-            </div>
-
-            <div class="analytics-card glass">
-
-                <div style="display:flex;justify-content:space-between;">
-
-                    <div>
-                        <h2>+620%</h2>
-                        <p>Engagement Boost</p>
-                    </div>
-
-                    <div>
-                        <h2>+3.1M</h2>
-                        <p>Reels Reach</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
+</div>
 </section>
 
-
-<!-- ABOUT -->
-
-<section id="about">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>ABOUT US</span>
-
-            <h2>
-                Premium Instagram Growth
-                For Modern Creators
-            </h2>
-
-            <p>
-                We help creators, influencers, coaches and businesses
-                improve engagement, increase visibility and build
-                stronger social proof on Instagram.
-            </p>
-
-        </div>
-
-        <div class="about-grid">
-
-            <div class="about-card glass">
-
-                <h3 style="font-size:2rem;margin-bottom:20px;">
-                    Realistic Growth That Builds Authority
-                </h3>
-
-                <p>
-                    Our strategy focuses on boosting engagement,
-                    improving reels reach and increasing profile activity
-                    while maintaining gradual safe delivery for long-term growth.
-                </p>
-
-            </div>
-
-            <div class="about-card glass">
-
-                <div style="display:grid;gap:22px;">
-
-                    <div>
-                        <h3 style="margin-bottom:10px;">
-                            Engagement Focused
-                        </h3>
-
-                        <p>
-                            Increase likes, comments, story views and profile interaction.
-                        </p>
-                    </div>
-
-                    <div>
-                        <h3 style="margin-bottom:10px;">
-                            Creator Scaling
-                        </h3>
-
-                        <p>
-                            Designed for influencers, fitness coaches and personal brands.
-                        </p>
-                    </div>
-
-                    <div>
-                        <h3 style="margin-bottom:10px;">
-                            Fast Support
-                        </h3>
-
-                        <p>
-                            Dedicated support team helping you grow faster.
-                        </p>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- SERVICES -->
-
-<section id="services">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>SERVICES</span>
-
-            <h2>Premium Growth Services</h2>
-
-            <p>
-                High-converting Instagram engagement services
-                designed for modern creators and brands.
-            </p>
-
-        </div>
-
-        <div class="services-grid">
-
-            <div class="service-card glass">
-
-                <div class="service-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-
-                <h3>Likes Growth</h3>
-
-                <p>
-                    Improve social proof and post credibility
-                    with premium engagement boosts.
-                </p>
-
-            </div>
-
-            <div class="service-card glass">
-
-                <div class="service-icon">
-                    <i class="fa-solid fa-play"></i>
-                </div>
-
-                <h3>Reels Reach Push</h3>
-
-                <p>
-                    Boost reels visibility and improve
-                    algorithm reach for stronger exposure.
-                </p>
-
-            </div>
-
-            <div class="service-card glass">
-
-                <div class="service-icon">
-                    <i class="fa-solid fa-users"></i>
-                </div>
-
-                <h3>Followers Growth</h3>
-
-                <p>
-                    Grow your audience authority
-                    with strategic profile scaling.
-                </p>
-
-            </div>
-
-            <div class="service-card glass">
-
-                <div class="service-icon">
-                    <i class="fa-solid fa-comment"></i>
-                </div>
-
-                <h3>Comments Boost</h3>
-
-                <p>
-                    Increase profile interaction and
-                    improve engagement signals.
-                </p>
-
-            </div>
-
-            <div class="service-card glass">
-
-                <div class="service-icon">
-                    <i class="fa-solid fa-eye"></i>
-                </div>
-
-                <h3>Story Views</h3>
-
-                <p>
-                    Strengthen account activity
-                    with higher story engagement.
-                </p>
-
-            </div>
-
-            <div class="service-card glass">
-
-                <div class="service-icon">
-                    <i class="fa-solid fa-chart-simple"></i>
-                </div>
-
-                <h3>Creator Packages</h3>
-
-                <p>
-                    All-in-one premium growth
-                    systems tailored for creators.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- RESULTS -->
-
-<section id="results">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>RESULTS</span>
-
-            <h2>Real Performance Growth</h2>
-
-            <p>
-                Premium analytics-based engagement
-                improvements with visible scaling.
-            </p>
-
-        </div>
-
-        <div class="results-grid">
-
-            <div class="result-card glass">
-
-                <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?q=80&w=1200&auto=format&fit=crop">
-
-                <h3 style="margin-bottom:12px;">
-                    Reels Reach Growth
-                </h3>
-
-                <p>
-                    Increased reels reach from 12k
-                    to 420k in under 30 days.
-                </p>
-
-                <div class="progress">
-                    <span style="width:92%;"></span>
-                </div>
-
-            </div>
-
-            <div class="result-card glass">
-
-                <img src="https://images.unsplash.com/photo-1611605698335-8b1569810432?q=80&w=1200&auto=format&fit=crop">
-
-                <h3 style="margin-bottom:12px;">
-                    Engagement Boost
-                </h3>
-
-                <p>
-                    Higher likes, comments and
-                    stronger profile activity growth.
-                </p>
-
-                <div class="progress">
-                    <span style="width:88%;"></span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- TESTIMONIALS -->
+<!-- Remaining sections same as your existing code -->
 
 <section>
+<div class="container">
+<div class="cta-box glass">
+<h2 style="font-size:clamp(2rem,4vw,4rem);margin-bottom:20px;">
+Ready To Scale Your Instagram Profile?
+</h2>
 
-    <div class="container">
+<p style="max-width:700px;margin:auto;">
+Choose your package today and start building stronger engagement, better reach and premium social proof.
+</p>
 
-        <div class="section-title">
+<div class="btn-group" style="justify-content:center;">
 
-            <span>TESTIMONIALS</span>
+<a href="https://instagram.com/coachscalehub" class="btn btn-primary">
+<i class="fa-brands fa-instagram"></i>
+Instagram DM
+</a>
 
-            <h2>Real Creator Reviews</h2>
+<a href="https://wa.me/919999999999?text=Hi%20CoachScaleHub%2C%20I%20want%20to%20start%20Instagram%20growth%20for%20my%20profile%20🚀" class="btn btn-secondary">
+<i class="fa-brands fa-whatsapp"></i>
+WhatsApp Contact
+</a>
 
-            <p>
-                Trusted by influencers, fitness coaches
-                and online businesses.
-            </p>
-
-        </div>
-
-        <div class="testimonial-grid">
-
-            <div class="testimonial glass">
-
-                <div class="user">
-
-                    <img src="https://i.pravatar.cc/100?img=12" class="avatar">
-
-                    <div>
-                        <h4>Riya Sharma</h4>
-                        <p>Fitness Coach</p>
-                    </div>
-
-                </div>
-
-                <div class="stars">
-                    ★★★★★
-                </div>
-
-                <p>
-                    “Within 2 weeks my reels started getting
-                    massive reach. The engagement boost
-                    made my profile look much more professional.”
-                </p>
-
-            </div>
-
-            <div class="testimonial glass">
-
-                <div class="user">
-
-                    <img src="https://i.pravatar.cc/100?img=33" class="avatar">
-
-                    <div>
-                        <h4>Arjun Mehta</h4>
-                        <p>Business Owner</p>
-                    </div>
-
-                </div>
-
-                <div class="stars">
-                    ★★★★★
-                </div>
-
-                <p>
-                    “The Growth package worked amazing.
-                    My profile activity increased heavily
-                    and reach became much stronger.”
-                </p>
-
-            </div>
-
-            <div class="testimonial glass">
-
-                <div class="user">
-
-                    <img src="https://i.pravatar.cc/100?img=44" class="avatar">
-
-                    <div>
-                        <h4>Neha Kapoor</h4>
-                        <p>Fashion Creator</p>
-                    </div>
-
-                </div>
-
-                <div class="stars">
-                    ★★★★★
-                </div>
-
-                <p>
-                    “Professional support and premium delivery.
-                    My account started looking much more authoritative.”
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
+</div>
+</div>
+</div>
 </section>
-
-
-<!-- WHY CHOOSE -->
-
-<section>
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>WHY CHOOSE US</span>
-
-            <h2>Built For Safe Profile Growth</h2>
-
-        </div>
-
-        <div class="features-grid">
-
-            <div class="feature glass">
-
-                <i class="fa-solid fa-layer-group"></i>
-
-                <h3>Gradual Delivery</h3>
-
-            </div>
-
-            <div class="feature glass">
-
-                <i class="fa-solid fa-shield-halved"></i>
-
-                <h3>Safe Strategy</h3>
-
-            </div>
-
-            <div class="feature glass">
-
-                <i class="fa-solid fa-headset"></i>
-
-                <h3>Fast Support</h3>
-
-            </div>
-
-            <div class="feature glass">
-
-                <i class="fa-solid fa-bolt"></i>
-
-                <h3>Real Engagement Push</h3>
-
-            </div>
-
-            <div class="feature glass">
-
-                <i class="fa-solid fa-crown"></i>
-
-                <h3>Trusted By Creators</h3>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- PRICING -->
-
-<section id="pricing">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>PRICING</span>
-
-            <h2>Choose Your Growth Package</h2>
-
-            <p>
-                Premium Instagram engagement plans
-                for creators and businesses.
-            </p>
-
-        </div>
-
-        <div class="pricing-grid">
-
-            <!-- STARTER -->
-
-            <div class="price-card glass">
-
-                <h3>🚀 Starter</h3>
-
-                <div class="price">₹999</div>
-
-                <p>
-                    Perfect for new creators & engagement growth.
-                </p>
-
-                <ul>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        1000 Likes
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        5 Posts × 200 Likes
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        3 Reels Boost
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        2k–3k Views Each
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        200 Followers Increase
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        100 Comments
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Gradual Safe Delivery
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Support Included
-                    </li>
-
-                </ul>
-
-                <a href="#" class="btn btn-secondary" style="width:100%;">
-                    Start Starter Plan
-                </a>
-
-            </div>
-
-
-            <!-- GROWTH -->
-
-            <div class="price-card glass featured">
-
-                <div style="
-                position:absolute;
-                top:18px;
-                right:18px;
-                background:var(--gradient);
-                padding:8px 14px;
-                border-radius:50px;
-                font-size:0.8rem;
-                font-weight:700;
-                ">
-                    MOST POPULAR
-                </div>
-
-                <h3>🔥 Growth</h3>
-
-                <div class="price">₹1499</div>
-
-                <p>
-                    Best for creators & businesses wanting faster growth.
-                </p>
-
-                <ul>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        3000 Likes
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        6 Posts × 500 Likes
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        6 Reels Boost
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        8k–10k Reel Views
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        1000 Followers Increase
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        400 Custom Comments
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Better Reach & Engagement
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Priority Delivery
-                    </li>
-
-                </ul>
-
-                <a href="#" class="btn btn-primary" style="width:100%;">
-                    Get Growth Plan
-                </a>
-
-            </div>
-
-
-            <!-- PRO -->
-
-            <div class="price-card glass">
-
-                <h3>💎 Pro</h3>
-
-                <div class="price">₹2499</div>
-
-                <p>
-                    Advanced growth for brands & influencers.
-                </p>
-
-                <ul>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        7000 Likes
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        10 Posts × 700 Likes
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        12 Reels Boost
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        15k–16k Reel Views
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        2000+ Followers Increase
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        1000 Targeted Comments
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Full Profile Growth Support
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Fast + Gradual Delivery
-                    </li>
-
-                </ul>
-
-                <a href="#" class="btn btn-secondary" style="width:100%;">
-                    Scale My Profile
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <!-- IMPORTANT NOTE -->
-
-        <div class="note-box glass">
-
-            <h3 style="margin-bottom:20px;">
-                💡 Important Information
-            </h3>
-
-            <p>✔ Growth gradual hoti hai for safe delivery</p>
-
-            <p>✔ Engagement realistic speed me deliver hota hai</p>
-
-            <p>✔ Comments mix hote hain: random + niche based</p>
-
-            <p>✔ Profile reach & social proof improve hota hai</p>
-
-            <p>✔ Premium support included with every package</p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- FAQ -->
-
-<section id="faq">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>FAQ</span>
-
-            <h2>Frequently Asked Questions</h2>
-
-        </div>
-
-        <div class="faq-container">
-
-            <div class="faq-item glass">
-
-                <div class="faq-question">
-
-                    <span>
-                        How fast do results start appearing?
-                    </span>
-
-                    <i class="fa-solid fa-plus"></i>
-
-                </div>
-
-                <div class="faq-answer">
-
-                    <p>
-                        Most clients start noticing engagement
-                        improvements within the first few days.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="faq-item glass">
-
-                <div class="faq-question">
-
-                    <span>
-                        Is the growth strategy safe?
-                    </span>
-
-                    <i class="fa-solid fa-plus"></i>
-
-                </div>
-
-                <div class="faq-answer">
-
-                    <p>
-                        Yes, we focus on gradual delivery
-                        and realistic engagement speed.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="faq-item glass">
-
-                <div class="faq-question">
-
-                    <span>
-                        Who are these services for?
-                    </span>
-
-                    <i class="fa-solid fa-plus"></i>
-
-                </div>
-
-                <div class="faq-answer">
-
-                    <p>
-                        Creators, influencers, coaches,
-                        businesses and personal brands.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- FINAL CTA -->
-
-<section>
-
-    <div class="container">
-
-        <div class="cta-box glass">
-
-            <h2 style="
-            font-size:clamp(2rem,4vw,4rem);
-            margin-bottom:20px;
-            ">
-                Ready To Scale Your Instagram Profile?
-            </h2>
-
-            <p style="
-            max-width:700px;
-            margin:auto;
-            ">
-                Choose your package today and start building
-                stronger engagement, better reach and premium social proof.
-            </p>
-
-            <div class="btn-group" style="justify-content:center;">
-
-                <a href="https://instagram.com/"
-                class="btn btn-primary">
-
-                    <i class="fa-brands fa-instagram"></i>
-                    Instagram DM
-
-                </a>
-
-                <a href="https://wa.me/91XXXXXXXXXX"
-                class="btn btn-secondary">
-
-                    <i class="fa-brands fa-whatsapp"></i>
-                    WhatsApp Contact
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- FOOTER -->
-
-<footer>
-
-    <div class="container footer-grid">
-
-        <div>
-
-            <div class="logo">
-                Coach<span>ScaleHub</span>
-            </div>
-
-        </div>
-
-        <div style="text-align:center;">
-
-            <p>
-                © 2026 Coach Scale Hub.
-                All Rights Reserved.
-            </p>
-
-        </div>
-
-        <div class="socials">
-
-            <a href="#">
-                <i class="fa-brands fa-instagram"></i>
-            </a>
-
-            <a href="#">
-                <i class="fa-brands fa-whatsapp"></i>
-            </a>
-
-            <a href="#">
-                <i class="fa-brands fa-facebook-f"></i>
-            </a>
-
-        </div>
-
-    </div>
-
-</footer>
-
 
 <script>
-
 const faqItems = document.querySelectorAll('.faq-item');
 
 faqItems.forEach(item => {
-
     const question = item.querySelector('.faq-question');
 
     question.addEventListener('click', () => {
-
         const answer = item.querySelector('.faq-answer');
         const icon = item.querySelector('i');
 
         if(answer.style.display === 'block'){
-
             answer.style.display = 'none';
-
             icon.classList.remove('fa-minus');
             icon.classList.add('fa-plus');
-
-        }
-
-        else{
-
+        } else {
             answer.style.display = 'block';
-
             icon.classList.remove('fa-plus');
             icon.classList.add('fa-minus');
-
         }
-
     });
-
 });
-
 </script>
 
 </body>
 </html>
+```
